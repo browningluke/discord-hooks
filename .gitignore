@@ -1,0 +1,10 @@
+_local/
+_old/
+
+.requirements.hash
+
+**/.DS_Store
+
+.venv/
+.env
+**/__pycache__/

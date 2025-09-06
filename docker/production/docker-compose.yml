@@ -1,0 +1,9 @@
+services:
+  dgdl:
+   image: "browningluke/discord-hooks:latest"
+   environment:
+    - DISCORD_TOKEN=<token>
+   volumes:
+     - ./_local/data:/data
+     - ./_local/hooks/config:/hooks/config
+     - ./_local/hooks/plugins:/hooks/plugins
